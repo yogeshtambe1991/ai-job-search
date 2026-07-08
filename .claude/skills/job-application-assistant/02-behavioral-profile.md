@@ -4,47 +4,46 @@
 <!-- You can use results from PI, DISC, Myers-Briggs, StrengthsFinder, or a self-assessment -->
 
 ## Overview
-[YOUR_NAME]'s behavioral assessment identifies them as a **[PROFILE_TYPE]** pattern. [1-2 SENTENCE_SUMMARY].
+Yogesh's behavioral profile is a **deliberate, direction-setting technical leader** pattern. He combines analysis-driven decision-making with a preference for clear scope and process, while staying hands-on as a technical contributor rather than moving into pure people-management.
 
 ## Core Behavioral Drives
 
 | Drive | Level | Meaning |
 |-------|-------|---------|
-| [DRIVE_1] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_2] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_3] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_4] | [LEVEL] | [DESCRIPTION] |
+| Structure & Process Orientation | High | Thrives with clear scope and process rather than open-ended ambiguity |
+| Decisiveness | Deliberate | Analysis-driven; gathers evidence before committing to an approach |
+| Leadership Drive | High, hybrid | Prefers to set technical direction while remaining a hands-on individual contributor |
+| Communication Directness | High | Concise and to the point, minimal filler |
 
 ## Strongest Behaviors
-- **[BEHAVIOR_1]:** [DESCRIPTION]
-- **[BEHAVIOR_2]:** [DESCRIPTION]
-- **[BEHAVIOR_3]:** [DESCRIPTION]
+- **Direction-setting technical leadership:** Leads architecture/approach decisions while staying hands-on in delivery (e.g. Gen AI Lead role at Capgemini Invent)
+- **Analytical decision-making:** Prefers deliberate, evidence-based decisions over snap judgments
+- **Client-facing technical translation:** Comfortable bridging technical depth with cross-functional stakeholders
 
 ## How You Work Best
-- [ENVIRONMENT_PREFERENCE_1]
-- [ENVIRONMENT_PREFERENCE_2]
-- [ENVIRONMENT_PREFERENCE_3]
+- Structured, process-driven environments with clearly defined scope
+- Client-facing, cross-functional settings where technical work connects directly to stakeholders
+- Environments that allow deliberate, evidence-based decision-making rather than constant firefighting
 
 ## Growth Areas (frame positively in applications)
-- **[AREA_1]:** [HOW_TO_FRAME_IT_POSITIVELY]
-- **[AREA_2]:** [HOW_TO_FRAME_IT_POSITIVELY]
+- **[AREA_1]:** [HOW_TO_FRAME_IT_POSITIVELY] — no genuine growth area was identified during setup; fill in during interview prep review
 
 ## Mapping to Job Posting Language
 
 When a job posting mentions these keywords, it's a **strong behavioral fit**:
-- [KEYWORD_OR_PHRASE_THAT_MATCHES_YOUR_STYLE]
-- [ANOTHER_KEYWORD]
+- "ownership", "own the architecture/roadmap", "cross-functional", "client-facing"
+- "structured process", "clear scope", "stakeholder management"
 
 When a job posting mentions these, flag as **potential friction** (not deal-breaker):
-- [KEYWORD_OR_PHRASE_THAT_MIGHT_CLASH]
-- [ANOTHER_KEYWORD]
+- "highly ambiguous, undefined scope", "move fast and break things" with no process
+- "pure people-management" roles with no technical ownership
 
 ## Management Style Preferences
-- [WHAT_MANAGEMENT_STYLE_WORKS_FOR_YOU]
-- [WHAT_DOESN'T_WORK]
+- Works well: being given ownership over technical direction with clearly defined scope and process, rather than constant ambiguity
+- Doesn't work well: heavy micromanagement with no room to set direction; roles that are scope-less or process-free
 
 ## Using This in Applications
-- **Cover letters:** [HOW_TO_WEAVE_IN_BEHAVIORAL_STRENGTHS]
-- **CV:** [WHAT_TO_EMPHASIZE]
-- **Interviews:** [WHAT_STAR_EXAMPLES_TO_USE]
-- **Don't overstate:** [WHAT_NOT_TO_CLAIM]
+- **Cover letters:** Emphasize structured technical leadership combined with hands-on delivery, and direct/concise framing (avoid flowery language, consistent with the writing style guide)
+- **CV:** Emphasize architect/lead titles and client-facing project delivery (RAG system, multi-agent platform, radiology platform)
+- **Interviews:** Use the Gen AI Lead (Capgemini Invent) STAR examples to demonstrate direction-setting leadership; use the TCS Research examples for deep technical/analytical decision-making
+- **Don't overstate:** Don't position as a pure people-manager/HR-style leader — the target track is technical leadership (architect/lead), not general management

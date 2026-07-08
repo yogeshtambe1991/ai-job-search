@@ -12,26 +12,47 @@ Keep answers to 1-2 minutes. Be specific. End with what you learned or would do 
 
 <!-- These are populated by /setup from your actual experience. Below are templates showing the format. -->
 
-### 1. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT - what was happening, what was the problem]
-**T:** [YOUR RESPONSIBILITY - what you specifically needed to do]
-**A:** [WHAT YOU DID - specific actions, tools, methods]
-**R:** [OUTCOME - measurable results, adoption, impact]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+## STAR Candidates (Complete Manually)
 
-### 2. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT]
-**T:** [YOUR RESPONSIBILITY]
-**A:** [WHAT YOU DID]
-**R:** [OUTCOME]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### RAG-based Insights System (Capgemini Invent, Gen AI Lead)
+**Source:** CV Projects section
+**What happened:** Led end-to-end development of a RAG system delivering contextualized technical insights for pharmaceutical operations, on a scalable AWS-native architecture (Lambda, Knowledge Base).
+**Why it matters:** Good for "tell me about a project you led end-to-end", "how do you evaluate AI system quality", RAG-specific technical questions
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
 
-### 3. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT]
-**T:** [YOUR RESPONSIBILITY]
-**A:** [WHAT YOU DID]
-**R:** [OUTCOME]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### Radiology Proactive Screening Platform (CitiusTech, AI Solution Architect)
+**Source:** CV Projects section
+**What happened:** Developed a clinical workflow application for proactive radiology and lung screening, integrating Databricks data services, a voice agent for patient calling, Langfuse call analytics, and Grafana dashboards on automated Azure DevOps pipelines.
+**Why it matters:** Good for "describe a complex system you architected", healthcare-domain fit questions, cross-functional integration questions
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
+### Multi-Agent System for Content Generation (Capgemini Invent, Gen AI Lead)
+**Source:** CV Projects section
+**What happened:** Built and deployed an agentic AI solution for automated content generation with human-in-the-loop feedback, using LangGraph and Anthropic models, orchestrating multiple specialized agents.
+**Why it matters:** Good for "have you built multi-agent systems", "how do you handle human-in-the-loop design", Anthropic/Claude-specific questions
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
+### Dialogue Summarization using Generative AI (TCS Research, AI Scientist / Project Lead)
+**Source:** CV Projects section
+**What happened:** Architected a GenAI solution summarizing human-machine dialogues using FLAN-T5 on SageMaker, applying few-shot inference, PEFT, prompt tuning, RLHF for toxicity reduction, and model compression for low-latency deployment.
+**Why it matters:** Good for deep technical ML questions (fine-tuning, RLHF, model compression), research-to-production questions
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
 
 <!-- Add more STAR examples as needed. Aim for 4-6 covering different competencies. -->
 

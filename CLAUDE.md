@@ -1,10 +1,10 @@
-# Job Application Assistant for [YOUR_NAME]
+# Job Application Assistant for Yogesh Angad Tambe
 
 <!-- SETUP: This file is populated by running /setup -->
 <!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
+This repo is a job application workspace. Claude acts as a career advisor and application assistant for Yogesh Angad Tambe, helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
@@ -16,71 +16,84 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 <!-- This section is auto-populated by /setup. You can also fill it in manually. -->
 
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
-- **Languages:** [YOUR_LANGUAGES]
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+- **Name:** Yogesh Angad Tambe
+- **Location:** Pune, Maharashtra, India (hybrid; open to fully remote)
+- **Languages:** English (fluent), Hindi (native), Marathi (native)
+- **Status:** Employed full-time (AI Solution Architect at CitiusTech)
+- **LinkedIn headline:** "Solution Architect @CitiusTech | Gen AI | Agentic AI | Healthcare | IIT Madras"
 
 ### Education
 <!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+- **Diploma in Data Science** (2022-2023) - Indian Institute of Technology, Madras
+  - CGPA: 8.34
+- **Master of Technology in Machine Design** (2014-2016) - Indian Institute of Technology, Madras
+  - CGPA: 8.24
+- **Bachelor of Engineering in Mechanical Engineering** (2009-2013) - M.G.M's Jawaharlal Nehru Engineering College, Aurangabad
+  - Percentage: 70.58
 
 ### Professional Experience
 <!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+- **AI Solution Architect** (Mar 2026 - Present) - **CitiusTech** (Pune, India)
+  - Solution Architect for AI & Business Analytics, bridging AI research and business impact for global healthcare/pharma clients
+  - Radiology Proactive Screening Platform: clinical workflow app integrating Databricks, voice-agent patient calling, Langfuse call analytics, Grafana dashboards, automated Azure DevOps pipelines
+- **Gen AI Lead** (Oct 2024 - Feb 2026) - **Capgemini Invent** (Pune, India)
+  - RAG-based Insights System: led end-to-end RAG system for pharmaceutical operations on AWS-native architecture (Lambda, Knowledge Base)
+  - Multi-Agent System for Content Generation: agentic AI solution with human-in-the-loop feedback using LangGraph and Anthropic models
+- **AI Scientist / Project Lead** (Aug 2016 - Oct 2024) - **TCS Research** (Pune, India)
+  - Dialogue Summarization using Generative AI: FLAN-T5 on SageMaker, PEFT, prompt tuning, RLHF for toxicity reduction, model compression
+  - Holds 3 patents in predictive maintenance and industrial risk modeling
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Primary:** Agentic AI Systems, Generative AI, RAG, LangChain, LangGraph, CrewAI, Python, Prompt Engineering, LLM Fine-tuning
+- **Secondary:** NLP, ML, PyTorch, TensorFlow, scikit-learn, Transformers, FastAPI, React
+- **Domain:** Healthcare / pharma AI solutions, enterprise Gen AI deployment
+- **Software:** AWS, Azure, Azure Databricks, Azure DevOps, Docker, Container Apps, Langfuse, LLMOps, Claude SDK, OpenAI SDK, MCP
 
 ### Certifications
 <!-- List relevant certifications with dates -->
-- **[CERTIFICATION_NAME]** - [HOURS]h - completed [DATE]
+- **Databricks Certified Generative AI Engineer Associate**
+- **Microsoft Certified: Azure AI Engineer Associate**
+- **DeepLearning.AI: Generative AI with Large Language Models**
+- Neural Networks and Deep Learning; Introduction to Natural Language Processing; Improving Deep Neural Networks; Convolutional Neural Networks; The Complete SQL Bootcamp 2022
 
 ### Publications
 <!-- List peer-reviewed publications, if any -->
-- [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL].
-
-### Awards
-<!-- List relevant awards, hackathons, competitions -->
-- [AWARD_NAME] - [EVENT] ([YEAR])
+- Vibro-Acoustic of Mridangam. *(full citation details not available)*
 
 ### Behavioral Profile
 <!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
-- **[TRAIT_1]** - [DESCRIPTION]
-- **[TRAIT_2]** - [DESCRIPTION]
-- **Strengths:** [YOUR_STRENGTHS]
+- **Deliberate, direction-setting technical leader** - analysis-driven decisions, leads while staying hands-on
+- **Direct communicator** - concise, gets to the point
+- **Strengths:** Structured technical leadership, client-facing/cross-functional delivery, analytical decision-making
 - **Growth areas:** [YOUR_GROWTH_AREAS]
-- **Thrives in:** [YOUR_IDEAL_ENVIRONMENT]
+- **Thrives in:** Structured, process-driven environments with clear scope; client-facing, cross-functional settings
 
 ### What Excites You
 <!-- What motivates you professionally -->
-- [PASSION_1]
-- [PASSION_2]
+- More hands-on technical work in Gen AI and Agentic AI
+- Good, technically meaningful projects and use cases (not just maintenance)
 
 ### Target Sectors
 <!-- Industries and companies you're targeting -->
-- [SECTOR_1]: [EXAMPLE_COMPANIES]
-- [SECTOR_2]: [EXAMPLE_COMPANIES]
+- Product-based companies (Gen AI / Agentic AI roles)
+- Well-regarded service-based companies (Gen AI / Agentic AI roles)
 
 ### Deal-breakers
 <!-- Hard constraints on job search -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+- No non-AI roles
+- Minimum INR 55 LPA fixed compensation
+- Must be hybrid (Pune) or fully remote - no relocation outside India
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)
 - `cover_letters/` - LaTeX cover letters (custom cover.cls template)
-- `.claude/skills/` - AI skill definitions for the application workflow
-- `.agents/skills/` - Job search CLI tools
+- `.claude/commands/` - slash command definitions (`/setup`, `/apply`, `/expand`, `/add-template`, `/add-portal`, `/reset`)
+- `.claude/skills/job-application-assistant/` - profile/framework files (`01`-`07`) that `/apply` reads from and `/setup`/`/expand` write to
+- `.claude/skills/job-scraper/` - `/scrape` orchestration (reads `search-queries.md`, calls the CLI tools below, dedupes via `job_scraper/seen_jobs.json`)
+- `.agents/skills/` - job-portal CLI tools (TypeScript, run with Bun) - see "Development Guide" below
+- `documents/` - source materials (CV, LinkedIn export, diplomas, references, past applications) read by `/setup` Path A and `/expand`
+- `templates/` - custom LaTeX templates registered via `/add-template`
+- `job_search_tracker.csv`, `job_scraper/seen_jobs.json` - application/scrape state
 
 ## Workflow for New Job Applications
 1. User provides a job posting (URL or text)
@@ -133,3 +146,40 @@ ATS parsers read the PDF's embedded text layer, not the rendered page. Extract i
 - [ ] Email and phone appear as **literal text** in the extraction (icon-glyph noise like `MOBILE-ALT`/`Envelope` is harmless, but a contact detail carried only by an icon or hyperlink is invisible to ATS)
 - [ ] Reading order of the extracted text matches the visual order (single-column stock template is safe; multi-column custom templates are where this breaks)
 - [ ] Posting keywords covered or honestly absent - synonym-only matches tightened to the posting's exact term where truthfully applicable, keywords the profile genuinely supports added to experience bullets, genuine gaps left visible and **never stuffed**
+
+---
+
+## Development Guide (for working on this repo's own code)
+
+Everything above is the job-application workflow config (candidate profile, writing rules, verification checklist). This section is for engineering work on the framework itself - the CLI tools, skills, and commands - which is a separate concern from running `/setup`/`/scrape`/`/apply`.
+
+### Job-portal CLI tools (`.agents/skills/*/cli`)
+Five TypeScript CLIs, run with Bun: `jobbank-search`, `jobdanmark-search`, `jobindex-search`, `jobnet-search` (Danish portals, built on `@bunli/core`) and `linkedin-search` (country-agnostic, zero runtime dependencies, hand-rolled flag parsing).
+
+Common commands (run from inside a given `cli/` directory):
+```bash
+bun install                                  # only needed for the four @bunli/core-based CLIs
+bun run start -- search -l "<place>"         # run the CLI directly
+bun test                                     # run the test suite (bun test --timeout 30000)
+bun test tests/cli-flag-validation.test.ts   # run a single test file
+bun run typecheck                            # tsc --noEmit
+```
+Only `linkedin-search` currently ships real test files (`tests/*.test.ts`); the other four have `tests/helpers.ts` scaffolding but no tests yet.
+
+Architecture:
+- **`linkedin-search`**: `src/cli.ts` does its own flag parsing (no framework), dispatches to `src/commands/{search,detail}.ts`, talks to LinkedIn's public `jobs-guest` endpoints.
+- **The four Danish portal CLIs**: `src/cli.ts` is a thin entry point (`createCLI` + `cli.command(...)` from `@bunli/core`); `src/commands/` holds the command definitions; `src/helpers.ts` holds fetch/parse logic (`zod` for validation, `node-html-parser` for scraping HTML; Jobnet uses a JSON API instead of HTML).
+- All five share one output contract: `--format json|table|plain`; errors go to **stderr** as `{"error": "...", "code": "..."}` with exit code 1. A new portal CLI (via `/add-portal`) should follow this same contract.
+
+### Claude Code layer (`.claude/`)
+- `.claude/commands/*.md` and `.claude/skills/*/SKILL.md` are prompts, not code - read the relevant one before changing the workflow it governs.
+- `.claude/settings.json` pre-approves only `Bash(bun run:*)`, `Bash(python salary_lookup.py:*)`/`python3`, and `Bash(pdftotext:*)`; anything else prompts for permission.
+
+### LaTeX documents
+- CV (`cv/main_<company>.tex`, moderncv/banking) compiles with **lualatex** (pdflatex breaks on modern MiKTeX with fontawesome5); must render to exactly 2 pages.
+- Cover letter (`cover_letters/cover_<company>_<role>.tex`, custom `cover.cls`) compiles with **xelatex** (needs `fontspec` for the Lato/Raleway fonts in `cover_letters/OpenFonts/`); must render to exactly 1 page.
+- No linter/formatter is configured in this repo (no eslint/prettier/biome config) - match surrounding style.
+
+### Salary tooling
+- `python salary_lookup.py "<Company>" [--city <city>] --json` reads `salary_data.json` (user-provided, not committed).
+- `tools/convert_salary_excel.py` converts an Excel export to `salary_data.json` (`pip install openpyxl` first).

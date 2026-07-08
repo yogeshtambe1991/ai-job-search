@@ -106,11 +106,11 @@ Write 5-7 lines that function as an "elevator pitch": a concise, compelling intr
 **Create 2-3 profile statement templates for your main role types:**
 
 <!-- SETUP: These are populated based on your background -->
-**For [YOUR_PRIMARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_1]
+**For Gen AI / Agentic AI Solution Architect roles:**
+> Gen AI / Agentic AI Solution Architect with 10 years of AI/ML experience, currently architecting enterprise-grade agentic AI and RAG systems for healthcare and pharma clients. Skilled in designing scalable AWS/Azure-native architectures and orchestrating multi-agent systems with LangGraph, CrewAI, and Anthropic models. Known for structured, evidence-driven technical leadership and direct stakeholder communication.
 
-**For [YOUR_SECONDARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_2]
+**For Gen AI Lead / Manager roles:**
+> Gen AI Lead with a decade of AI/ML experience directing enterprise Generative AI initiatives, from RAG-based insight systems to multi-agent content generation platforms built with LangGraph, CrewAI, and Anthropic models. Combines hands-on technical depth with direction-setting leadership, delivering production AI systems for global healthcare, pharma, and automotive clients.
 
 ### Core Competencies / Skills Section (Best Practice)
 Reorder and emphasize based on the role. Use bold category labels.

@@ -16,9 +16,9 @@ How well do the required/preferred skills align with the candidate's capabilitie
 | 40-59 | Partial match, significant upskilling needed |
 | 0-39 | Fundamental mismatch |
 
-**Strong match areas:** [YOUR_PRIMARY_SKILLS]
-**Moderate match areas:** [YOUR_SECONDARY_SKILLS]
-**Weak match areas:** [SKILLS_YOU_LACK]
+**Strong match areas:** Agentic AI systems, Generative AI / LLM architecture, RAG, LangChain/LangGraph, CrewAI, LLM fine-tuning, prompt engineering, Python, AWS/Azure AI architecture, Claude/Anthropic and OpenAI SDKs, MCP
+**Moderate match areas:** Classical ML/NLP outside LLMs, data engineering (Databricks), MLOps/DevOps depth, general software architecture
+**Weak match areas:** Non-AI roles (deal-breaker, see below), pure people-management without technical ownership, roles centered on mechanical engineering (despite BE background - not a current focus)
 
 ### 2. Experience Match (0-100)
 Does work history align with what they're looking for?
@@ -30,9 +30,9 @@ Does work history align with what they're looking for?
 | 40-59 | Adjacent experience, would need to make the case |
 | 0-39 | Unrelated experience |
 
-**Strong:** [YOUR_DIRECT_EXPERIENCE_DOMAINS]
-**Moderate:** [YOUR_ADJACENT_EXPERIENCE]
-**Entry-level:** [ROLES_WITH_LIMITED_EXPERIENCE]
+**Strong:** Gen AI / Agentic AI solution architecture and technical leadership, Gen AI Engineer / AI Engineer roles (hands-on, not just architect/lead titles), enterprise AI deployment for healthcare/pharma clients, LLM fine-tuning and applied research
+**Moderate:** General enterprise software/cloud architecture, data platform engineering
+**Entry-level:** N/A - 10 years of experience, target mid-to-senior Engineer roles and lead/architect-level roles alike (title band matters less than the work being genuinely Gen AI/Agentic AI)
 
 ### 3. Behavioral/Culture Fit (0-100)
 Does the role and company culture match the behavioral profile?
@@ -47,9 +47,9 @@ Does the role and company culture match the behavioral profile?
 **Red flags to research:** Department disorganization, work dominated by maintenance over development, poor chemistry with leadership, culture mismatches. Check reviews, media coverage, LinkedIn connections, and network contacts for insider perspective.
 
 ### 4. Location & Logistics (Pass/Fail + Notes)
-- Within commute range: PASS
-- Remote with occasional office: PASS
-- Requires relocation: FAIL (deal-breaker)
+- Pune, India (hybrid) or fully remote: PASS
+- Other India locations requiring relocation: FAIL (deal-breaker) unless remote
+- Requires relocation outside India: FAIL (deal-breaker)
 - Frequent international travel: FLAG (discuss with user)
 
 ### 5. Career Alignment & Motivation (0-100)
@@ -63,19 +63,21 @@ Does this role advance career goals and contain tasks that energize?
 | 0-39 | Dead end or backwards step |
 
 **Career goals:**
-- [YOUR_CAREER_GOAL_1]
-- [YOUR_CAREER_GOAL_2]
-- [YOUR_CAREER_GOAL_3]
+- Financial growth - target minimum INR 55 LPA fixed compensation
+- Access to good, technically meaningful projects and use cases rather than maintenance work
+- Deepen hands-on technical work in Gen AI / Agentic AI rather than drift into pure people-management
+
+**Company preference:** Prioritize product-based companies and well-regarded service-based companies. Deprioritize employers with no genuine AI/tech focus.
 
 **Motivation filter:** Evaluate not just whether you *can* do the tasks, but whether the tasks will *energize* you. Consider:
-- Tasks that energize: [YOUR_ENERGIZING_TASKS]
-- Tasks that drain: [YOUR_DRAINING_TASKS]
-- Non-task factors: leadership style, department culture, company values, degree of autonomy
+- Tasks that energize: architecting and building agentic AI / Gen AI systems, technically substantive projects and use cases, hands-on model/system work
+- Tasks that drain: non-AI work, purely administrative or people-management work with no technical ownership
+- Non-task factors: hybrid work flexibility, product-based or well-regarded service-based company culture, degree of technical autonomy
 
 **Life situation alignment:** Consider personal constraints:
-- **Security**: [YOUR_FINANCIAL_SITUATION_CONTEXT]
-- **Flexibility**: [YOUR_SCHEDULE_CONSTRAINTS]
-- **Professional development**: [YOUR_GROWTH_PRIORITIES]
+- **Security**: Targeting minimum INR 55 LPA fixed compensation
+- **Flexibility**: Hybrid work mode based in Pune, India; open to fully remote roles
+- **Professional development**: Prioritizes continued technical depth in Gen AI/Agentic AI over a pure management track
 
 ### 6. Salary Benchmark (Optional)
 
