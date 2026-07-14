@@ -99,7 +99,7 @@ The font wrapper is mandatory — if you just move `\begin{itemize}` outside `\l
 \lettercontent{I look forward to hearing from you.}
 
 \begin{flushright}
-\closing{Kind regards,\\}
+\closing{Kind regards,}
 
 \signature{[YOUR_NAME]}
 \end{flushright}
@@ -113,7 +113,7 @@ The font wrapper is mandatory — if you just move `\begin{itemize}` outside `\l
 | `\namesection{}{Name}{contact info}` | Header with name and contact |
 | `\currentdate{date}` | Date field (use `\today` or explicit date) |
 | `\lettercontent{text}` | Body paragraph (adds spacing after) |
-| `\closing{text}` | Closing line |
+| `\closing{text}` | Closing line (the class already appends `\\` internally — do not add a trailing `\\` in the argument or xelatex fails) |
 | `\signature{name}` | Printed name below signature |
 
 ## Tailoring Guidelines
