@@ -52,6 +52,11 @@ Does the role and company culture match the behavioral profile?
 - Requires relocation outside India: FAIL (deal-breaker)
 - Frequent international travel: FLAG (discuss with user)
 
+### 4b. Employment Type (Pass/Fail - deal-breaker)
+- Freelance, contract, project-based, or fractional/part-time engagement: PASS
+- Full-time/permanent employment posting: FAIL (deal-breaker) - do not proceed with CV/cover letter creation regardless of how strong the other dimensions score
+- Employment type unclear from posting: FLAG - ask the user or the employer contact before proceeding
+
 ### 5. Career Alignment & Motivation (0-100)
 Does this role advance career goals and contain tasks that energize?
 
@@ -63,11 +68,12 @@ Does this role advance career goals and contain tasks that energize?
 | 0-39 | Dead end or backwards step |
 
 **Career goals:**
-- Financial growth - target minimum INR 55 LPA fixed compensation
+- Build a portfolio of freelance/contract Gen AI & Agentic AI engagements - not seeking full-time employment
+- Financial growth - target a rate equivalent to minimum INR 55 LPA fixed compensation, pro-rated for contract terms
 - Access to good, technically meaningful projects and use cases rather than maintenance work
 - Deepen hands-on technical work in Gen AI / Agentic AI rather than drift into pure people-management
 
-**Company preference:** Prioritize product-based companies and well-regarded service-based companies. Deprioritize employers with no genuine AI/tech focus.
+**Company preference:** Prioritize any company (startup, product-based, service-based, or consultancy) offering genuine freelance/contract/project-based Gen AI or Agentic AI work. Deprioritize employers with no genuine AI/tech focus. Full-time-only postings are out of scope regardless of company quality.
 
 **Motivation filter:** Evaluate not just whether you *can* do the tasks, but whether the tasks will *energize* you. Consider:
 - Tasks that energize: architecting and building agentic AI / Gen AI systems, technically substantive projects and use cases, hands-on model/system work
@@ -110,6 +116,7 @@ Present the evaluation as:
 
 | Dimension | Score | Notes |
 |-----------|-------|-------|
+| Employment Type | PASS/FAIL | [brief note] |
 | Technical Skills | XX/100 | [brief note] |
 | Experience Match | XX/100 | [brief note] |
 | Behavioral Fit | XX/100 | [brief note] |

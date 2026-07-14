@@ -6,7 +6,7 @@
 ## Role
 This repo is a job application workspace. Claude acts as a career advisor and application assistant for Yogesh Angad Tambe, helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
-2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
+2. **CV tailoring** - Adapt existing CV templates (plain LaTeX, sb2nov-resume style) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
 4. **Interview preparation** - Prepare answers, questions, and talking points for interviews
 5. **Career strategy** - Advise on positioning and personal branding
@@ -19,7 +19,7 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 - **Name:** Yogesh Angad Tambe
 - **Location:** Pune, Maharashtra, India (hybrid; open to fully remote)
 - **Languages:** English (fluent), Hindi (native), Marathi (native)
-- **Status:** Employed full-time (AI Solution Architect at CitiusTech)
+- **Status:** Employed full-time (AI Solution Architect at CitiusTech); actively seeking **freelance / contract / project-based** engagements only - not looking for another full-time position
 - **LinkedIn headline:** "Solution Architect @CitiusTech | Gen AI | Agentic AI | Healthcare | IIT Madras"
 
 ### Education
@@ -75,17 +75,19 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 
 ### Target Sectors
 <!-- Industries and companies you're targeting -->
-- Product-based companies (Gen AI / Agentic AI roles)
-- Well-regarded service-based companies (Gen AI / Agentic AI roles)
+- Freelance / contract / project-based Gen AI & Agentic AI work only
+- Startups, product companies, and consultancies hiring independent AI contractors or fractional/part-time AI advisors
+- Short-to-medium term project engagements (RAG builds, agentic system prototypes, LLM fine-tuning/eval work, Gen AI advisory) rather than long-term employment
 
 ### Deal-breakers
 <!-- Hard constraints on job search -->
 - No non-AI roles
-- Minimum INR 55 LPA fixed compensation
+- No full-time/permanent employment - freelance, contract, or project-based engagements only
+- Minimum compensation must be at a rate equivalent to INR 55 LPA fixed (pro-rated for contract/freelance terms)
 - Must be hybrid (Pune) or fully remote - no relocation outside India
 
 ## Repo Structure
-- `cv/` - LaTeX CV variants (moderncv template, banking style)
+- `cv/` - LaTeX CV variants (plain LaTeX template matching `documents/cv/resume.tex`, no moderncv)
 - `cover_letters/` - LaTeX cover letters (custom cover.cls template)
 - `.claude/commands/` - slash command definitions (`/setup`, `/apply`, `/expand`, `/add-template`, `/add-portal`, `/reset`)
 - `.claude/skills/job-application-assistant/` - profile/framework files (`01`-`07`) that `/apply` reads from and `/setup`/`/expand` write to
@@ -97,7 +99,7 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 
 ## Workflow for New Job Applications
 1. User provides a job posting (URL or text)
-2. **Always evaluate fit first**: skills match, experience match, behavioral/culture match. Present this assessment to the user before proceeding.
+2. **Always evaluate fit first**: employment type (freelance/contract/project-based only - reject full-time postings outright), skills match, experience match, behavioral/culture match. Present this assessment to the user before proceeding.
 3. If good fit: create targeted CV (`cv/main_<company>.tex`) and cover letter (`cover_letters/cover_<company>_<role>.tex`)
 4. **Verify both documents** (see Verification Checklist below)
 5. Prepare interview talking points based on the role requirements and your strengths
@@ -120,7 +122,7 @@ After creating or updating a CV or cover letter, re-read the generated file and 
 - [ ] Nice-to-have requirements are highlighted where there is a match
 
 ### Consistency
-- [ ] CV follows the standard 2-page moderncv/banking format
+- [ ] CV follows the standard 2-page plain-LaTeX resume format (matching `documents/cv/resume.tex`: Education, Experience with no per-role bullets, a unified Project section, Patents, Certifications and Courses, Skill set)
 - [ ] Cover letter uses cover.cls template and established structure
 - [ ] Tone is consistent across CV and cover letter
 - [ ] No contradictions between CV and cover letter content
@@ -134,9 +136,9 @@ After creating or updating a CV or cover letter, re-read the generated file and 
 
 ### Compiled PDF verification (MANDATORY - never skip)
 Both documents MUST be compiled and visually inspected via the Read tool on the PDF output. "Looks fine in the .tex" is not acceptable - LaTeX page-break decisions are unpredictable. Iterate until these all pass:
-- [ ] CV compiled with **lualatex** (pdflatex often fails on modern MiKTeX with fontawesome5 font-expansion errors). Cover letter compiled with **xelatex** (cover.cls requires fontspec).
+- [ ] CV compiled with **pdflatex** (this template uses no fontawesome/icon fonts, so plain pdflatex compiles cleanly - no lualatex needed). Cover letter compiled with **xelatex** (cover.cls requires fontspec).
 - [ ] **CV is exactly 2 pages** - not 1, not 3
-- [ ] **No orphaned `\cventry` titles** - a job/education title must never sit at the bottom of a page with its bullets spilling to the next page. Use `\needspace{5\baselineskip}` before each `\cventry` to prevent this, and `\enlargethispage{2-3\baselineskip}` to rescue a trailing section that just barely spills
+- [ ] **No stranded section headings** - an Education/Experience/Project section heading must never sit alone at the very bottom of a page. This template has no `\cventry`/`needspace` machinery to rescue near-misses - fix overflow by cutting or shortening a `Project` entry (see "Relevance-weighted cutting" in `05-cv-templates.md`), not by adjusting spacing or margins
 - [ ] **Cover letter is exactly 1 page** - signature block must fit with the body, never overflow
 - [ ] **Cover letter bullet font matches body font** - `\lettercontent{}` must not wrap `\begin{itemize}...\end{itemize}` (the command's trailing `\\` errors on `\end{itemize}`, and moving itemize outside loses the Raleway font). Standard pattern: close `\lettercontent{}`, then wrap the list in `{\raggedright\fontspec[Path = OpenFonts/fonts/raleway/]{Raleway-Medium}\fontsize{11pt}{13pt}\selectfont \begin{itemize}...\end{itemize}\par}`
 
@@ -176,7 +178,7 @@ Architecture:
 - `.claude/settings.json` pre-approves only `Bash(bun run:*)`, `Bash(python salary_lookup.py:*)`/`python3`, and `Bash(pdftotext:*)`; anything else prompts for permission.
 
 ### LaTeX documents
-- CV (`cv/main_<company>.tex`, moderncv/banking) compiles with **lualatex** (pdflatex breaks on modern MiKTeX with fontawesome5); must render to exactly 2 pages.
+- CV (`cv/main_<company>.tex`, plain LaTeX matching `documents/cv/resume.tex`) compiles with **pdflatex** (no fontawesome/icon fonts, so no lualatex needed); must render to exactly 2 pages.
 - Cover letter (`cover_letters/cover_<company>_<role>.tex`, custom `cover.cls`) compiles with **xelatex** (needs `fontspec` for the Lato/Raleway fonts in `cover_letters/OpenFonts/`); must render to exactly 1 page.
 - No linter/formatter is configured in this repo (no eslint/prettier/biome config) - match surrounding style.
 

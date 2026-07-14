@@ -4,69 +4,82 @@
 
 ## Search Sites
 
-Primary (India job market):
-- **linkedin.com/jobs** - LinkedIn job listings (filter: India / Pune / Remote)
-- **naukri.com** - major Indian job board
-- Google site-searches (`site:` filters) for company career pages and other job boards
+Primary (freelance / contract marketplaces):
+- **upwork.com** - freelance/contract Gen AI and Agentic AI project listings
+- **toptal.com** - vetted freelance talent marketplace, Gen AI / AI engineering projects
+- **freelancer.com** - freelance/contract project listings
+- Google site-searches (`site:` filters) for "contract", "freelance", or "project-based" Gen AI roles on company career pages
 
-Secondary (company career pages via Google):
-- Direct Google searches with `site:` filters for known target companies
+Secondary (India job market, filtered to contract/freelance only):
+- **linkedin.com/jobs** - LinkedIn job listings, filter to Contract/Temporary employment type (India / Pune / Remote)
+- **naukri.com** - filter to contract/freelance listings only
+
+Note: this profile is freelance/contract-only - exclude full-time/permanent postings from all sources regardless of company quality.
 
 ## Query Categories
 
 Queries are grouped by priority. Each query should be combined with your location terms ("Pune", "Remote", "India") where the site supports it.
 
-### Priority 1: Gen AI / Agentic AI Solution Architect
+### Priority 1: Freelance Gen AI / Agentic AI Solution Architect & Consultant
 
-These match your strongest and most desired career direction.
-
-```
-site:linkedin.com/jobs "Gen AI Solution Architect" Pune OR Remote
-site:linkedin.com/jobs "Agentic AI Architect" India
-site:naukri.com "Gen AI Solution Architect" Pune
-site:naukri.com "Agentic AI" Architect Pune OR Remote
-```
-
-### Priority 2: Gen AI Lead / Manager
-
-These match your domain expertise and leadership track.
+These match your strongest and most desired freelance/contract direction.
 
 ```
-site:linkedin.com/jobs "Gen AI Lead" India
-site:linkedin.com/jobs "Generative AI Manager" Pune OR Remote
-site:naukri.com "Gen AI Lead" Pune
-site:naukri.com "Generative AI" Manager India
+site:upwork.com "Gen AI" OR "Agentic AI" architect OR consultant
+site:toptal.com "Generative AI" OR "Agentic AI" freelance
+site:linkedin.com/jobs "Gen AI" OR "Agentic AI" architect contract OR freelance Pune OR Remote
+site:naukri.com "Gen AI" OR "Agentic AI" architect contract Pune OR Remote
 ```
 
-### Priority 3: AI Engineer (Gen AI / Agentic AI)
+### Priority 1b: Freelance AI Architect / Solution Architect (broader)
 
-Explicit target alongside Architect/Lead - not just an adjacent/fallback category. Hands-on engineering roles building Gen AI/agentic systems.
-
-```
-site:linkedin.com/jobs "Gen AI Engineer" Pune OR Remote
-site:linkedin.com/jobs "AI/ML Engineer" "Generative AI" OR "Agentic AI" Pune OR Remote
-site:naukri.com "Gen AI Engineer" Pune
-site:naukri.com "AI Engineer" "Generative AI" OR "Agentic AI" OR RAG Pune
-```
-
-### Priority 4: AI Scientist / ML Lead (adjacent)
-
-Adjacent roles you could pivot into.
+Broader architect-title net that doesn't require a "Gen AI" prefix - catches contract/freelance postings that use plain "AI Architect" or "Solution Architect" language but are genuinely AI-focused (matches your current "AI Solution Architect" title).
 
 ```
-site:linkedin.com/jobs "AI Scientist" LLM Pune OR Remote
-site:naukri.com "AI Scientist" Agentic OR "Gen AI" Pune
-site:linkedin.com/jobs "Applied AI Lead" India
+site:upwork.com "AI Architect" OR "Solution Architect" "Generative AI" OR LLM
+site:linkedin.com/jobs "AI Architect" contract OR freelance Pune OR Remote
+site:naukri.com "Solution Architect" "Generative AI" OR "Agentic AI" OR LLM contract Pune
 ```
 
-### Priority 5: Broader Technical / Consulting
+### Priority 2: Freelance Gen AI Lead / Fractional Advisor
 
-Wider net for general technical roles.
+These match your domain expertise and leadership track, on a project/fractional basis.
 
 ```
-site:linkedin.com/jobs "RAG" OR "LangGraph" OR "Agentic AI" developer Pune OR Remote
-site:naukri.com "LangChain" OR "LangGraph" OR "CrewAI" Pune
-site:linkedin.com/jobs "AI Consultant" healthcare OR pharma India
+site:upwork.com "Gen AI Lead" OR "fractional AI advisor" project
+site:linkedin.com/jobs "Gen AI Lead" contract OR freelance India
+site:naukri.com "Gen AI Lead" contract Pune
+```
+
+### Priority 3: Freelance AI Engineer (Gen AI / Agentic AI)
+
+Explicit target alongside Architect/Lead - not just an adjacent/fallback category. Hands-on freelance engineering projects building Gen AI/agentic systems.
+
+```
+site:upwork.com "Gen AI Engineer" OR "AI/ML Engineer" "Generative AI" OR "Agentic AI" project
+site:toptal.com "Gen AI Engineer" OR "AI Engineer" freelance
+site:linkedin.com/jobs "Gen AI Engineer" contract OR freelance Pune OR Remote
+site:naukri.com "AI Engineer" "Generative AI" OR "Agentic AI" OR RAG contract Pune
+```
+
+### Priority 4: Freelance AI Scientist / Applied AI Consultant (adjacent)
+
+Adjacent freelance/project roles you could pivot into.
+
+```
+site:upwork.com "AI Scientist" OR "Applied AI" LLM project
+site:naukri.com "AI Scientist" Agentic OR "Gen AI" contract Pune
+site:linkedin.com/jobs "Applied AI" consultant contract India
+```
+
+### Priority 5: Broader Technical / Consulting Projects
+
+Wider net for general freelance/contract technical work.
+
+```
+site:upwork.com "RAG" OR "LangGraph" OR "Agentic AI" developer project
+site:freelancer.com "LangChain" OR "LangGraph" OR "CrewAI" project
+site:linkedin.com/jobs "AI Consultant" healthcare OR pharma contract OR freelance India
 ```
 
 ## Location Filter
@@ -83,7 +96,7 @@ Only include jobs posted within the last 14 days, or with an application deadlin
 
 ## Company Preference
 
-Prioritize product-based companies and well-regarded service-based companies (per candidate's stated preference). Deprioritize employers with no genuine AI/tech focus, and exclude non-AI roles entirely (deal-breaker).
+Prioritize any company - startup, product-based, service-based, or consultancy - offering genuine freelance/contract/project-based Gen AI or Agentic AI work (per candidate's stated preference). Deprioritize employers with no genuine AI/tech focus, and exclude non-AI roles and full-time/permanent postings entirely (deal-breakers).
 
 ## Adapting Queries
 

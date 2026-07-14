@@ -10,8 +10,8 @@
 - **Email:** yogeshtambe1991@gmail.com
 - **LinkedIn:** http://www.linkedin.com/in/yogesh-tambe
 - **Languages:** English (fluent), Hindi (native), Marathi (native)
-- **Status:** Employed full-time (AI Solution Architect at CitiusTech)
-- **Constraints:** Hybrid work based in Pune, India; open to fully remote roles; not open to relocation outside India
+- **Status:** Employed full-time (AI Solution Architect at CitiusTech); seeking **freelance / contract / project-based** engagements only - not open to another full-time role
+- **Constraints:** Hybrid work based in Pune, India; open to fully remote roles; not open to relocation outside India; freelance/contract/project-based engagements only, no full-time/permanent employment
 
 ## Education
 
